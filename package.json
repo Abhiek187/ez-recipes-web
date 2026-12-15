@@ -34,7 +34,7 @@
     "eslint": "^10.17.0",
     "fake-indexeddb": "^6.2.9",
     "jsdom": "^31.2.0",
-    "typescript": "^7.0.2",
+    "typescript": "^6.0.3",
     "typescript-eslint": "^8.75.0",
     "vitest": "^5.0.2"
   }
